@@ -23,3 +23,7 @@ Appended by `python -m dms_lab demo rehearse`. One line per run.
 | 2026-12-05 22:53 UTC | offline | PASS | 0s | offline_before_flags=ok, offline_after_flags=ok, D08_offline=ok | 20261205T225304Z-rehearse-offline |
 | 2026-12-05 23:34 UTC | offline | PASS | 0s | offline_before_flags=ok, offline_after_flags=ok, D08_offline=ok | 20261205T233407Z-rehearse-offline |
 | 2026-12-05 23:52 UTC | offline | PASS | 0s | offline_before_flags=ok, offline_after_flags=ok, D08_offline=ok | 20261205T235210Z-rehearse-offline |
+| 2026-12-07 09:49 UTC | offline | PASS | 0s | offline_before_flags=ok, offline_after_flags=ok, D08_offline=ok | 20261207T094913Z-rehearse-offline |
+| 2026-12-07 09:55 UTC | offline | PASS | 0s | offline_before_flags=ok, offline_after_flags=ok, D08_offline=ok | 20261207T095535Z-rehearse-offline |
+| 2026-12-07 10:03 UTC | offline | PASS | 0s | offline_before_flags=ok, offline_after_flags=ok, D08_offline=ok | 20261207T100317Z-rehearse-offline |
+| 2026-12-07 16:58 UTC | offline | PASS | 0s | offline_before_flags=ok, offline_after_flags=ok, D08_offline=ok | 20261207T165803Z-rehearse-offline |

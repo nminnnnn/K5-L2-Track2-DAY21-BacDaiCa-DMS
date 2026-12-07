@@ -1,0 +1,102 @@
+{
+  "clips": {
+    "g03-c3": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "day21-g03-state-g03-c3.zip!annotations.xml"
+      ],
+      "task_id": null,
+      "segments": [
+        [
+          null,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g03",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "occlusion"
+    }
+  },
+  "image_tasks": [
+    {
+      "source": "day21-g03-landmark-g03-c3.zip!annotations.xml",
+      "task_id": null,
+      "job_id": null,
+      "segments": [
+        [
+          null,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    }
+  ],
+  "tool": "dms_lab 1.1.0",
+  "guideline_version": "dms-lab-v1.1",
+  "config": "C:\\Users\\buck\\Napplee\\K5-L2-Track2-DAY21-BacDaiCa-DMS\\config\\lab.yaml",
+  "schema_sha256": {
+    "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
+    "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
+  },
+  "manifest_dir": "C:\\Users\\buck\\Napplee\\K5-L2-Track2-DAY21-BacDaiCa-DMS\\data\\manifests",
+  "manifest_sha256": {
+    "clips.csv": "1cd8a9d3deb2aafb4f824fced733ccd016876136869fb5a1b53158a1823c6c28",
+    "frame_map.csv": "371c364ac531ec5f0fb8021ae2a113b95c12b81e9efdcb9a66b065297bac98e0",
+    "assignments.csv": ""
+  },
+  "inputs": [
+    {
+      "source": "day21-g03-landmark-g03-c3.zip!annotations.xml",
+      "sha256": "0ac0e6e4bac4c05836c4a4d35e25fbbda4c4ad1fa901fe6cc42292ff3df8c384",
+      "kind": "images",
+      "task_id": null,
+      "job_id": null,
+      "task_name": "day21-g03-landmark-g03-c3",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g03-state-g03-c3.zip!annotations.xml",
+      "sha256": "8b768aec816388a2f8fa726ca9a559abfdf25093a5690c32ac1f8cdeeb3b0dcf",
+      "kind": "video",
+      "task_id": null,
+      "job_id": null,
+      "task_name": "day21-g03-state-g03-c3",
+      "frames": [
+        0,
+        479
+      ]
+    }
+  ],
+  "counts": {
+    "states": 480,
+    "events": 2,
+    "unknown": 9,
+    "landmarks": 200,
+    "faces": 4
+  },
+  "issues": [],
+  "blocked": false,
+  "raw_exports_modified": false,
+  "not_exported": {
+    "clips": [
+      "g03-c1",
+      "g03-c2"
+    ],
+    "images": [
+      "g03-c1_f00028.png",
+      "g03-c1_f00081.png",
+      "g03-c1_f00191.png",
+      "g03-c1r_lapa_8604096936_0.jpg",
+      "g03-c2_f00120.png",
+      "g03-c2_f00216.png",
+      "g03-c2_f00261.png",
+      "g03-c2r_lapa_11895262983_1.jpg"
+    ]
+  }
+}

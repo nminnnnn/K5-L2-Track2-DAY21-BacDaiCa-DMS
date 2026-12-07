@@ -196,3 +196,61 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+
+## Bắc g03 — sắp xếp tệp nhận được (2026-12-07, UTC+7)
+
+Chuyển ZIP landmark c3 vào `exports/before/`, issues vào `reports/before/issues.csv` và nhật ký vào `qc/review_log.csv`.
+SHA-256 trước/sau khớp cho cả ba tệp; không sửa raw exports hoặc quyết định review được bàn giao.
+
+| Kiểm tra | Kết quả |
+|---|---|
+| ZIP landmark c3 | Chỉ annotations.xml, 4 ảnh có 1 box + 7 skeleton mỗi ảnh; metadata owner/assignee không có giá trị. |
+| Normalize riêng ZIP landmark c3 → `work/bac-before-landmark-c3` | 200 điểm, 4 mặt, 0 issue; NOTE thiếu phần khác đúng với export riêng. |
+| Check → `reports/bac-before-landmark-c3` | 0 blocker, 0 error, 1 review VISIBILITY_MIN; chưa xác nhận độ chính xác theo ảnh. |
+| `py -3.12 -m pytest -q --basetemp <thư mục tạm mới>` với `PYTHONUTF8=1` | 78 passed, 7 skipped; log `qc/pytest_bac_received.txt`. |
+| `py -3.12 -m dms_lab demo rehearse --mode offline` | PASS, run `20261207T094913Z-rehearse-offline`; chỉ pipeline fixture tổng hợp. |
+| CVAT live / review / after / agreement | Chưa thực hiện: thiếu ZIP state c3, cấu hình/quyền ghi CVAT và agreement. |
+
+
+## Bắc g03 — nhận ZIP state c3 (2026-12-07, UTC+7)
+
+Đã chuyển ZIP state c3 vào `exports/before/`, SHA-256 không đổi; đúng task, annotations-only, không có metadata owner/assignee được điền.
+Normalize cả hai ZIP c3 vào `work/bac-before-c3`: 480 state, 2 event, 10 unknown, 200 điểm, 4 mặt, 0 issue.
+Check tại `reports/bac-before-c3`: 0 blocker/error, 2 review (EVENT_DURATION 472–479 và VISIBILITY_MIN frame 178).
+Không sửa nhãn, không ghi CVAT, không thay quyết định trong review_log.
+
+Kiểm lại sau khi nhận state: pytest (Python 3.12, PYTHONUTF8=1, basetemp mới) 78 passed, 7 skipped; rehearsal offline PASS (`20261207T095535Z-rehearse-offline`, fixture only). Không chạy live vì chưa có cấu hình và sự đồng ý.
+
+## 2026-12-07 - c3 CVAT import checks
+- py -3.12 -m pytest -q: 77 passed, 7 skipped, 1 failed (Windows cp1252 UnicodeDecodeError).
+- py -3.12 -X utf8 -m pytest -q: 78 passed, 7 skipped.
+- py -3.12 -X utf8 -m dms_lab demo rehearse --mode offline: PASS (synthetic fixtures only; not a live round-trip).
+- Live demo rehearsal not run: user authorized g03 c3 import, not demo server writes.
+
+
+## 2026-12-07 16:45 - saved c3 after export
+- Exported annotations-only state and landmark c3 through authenticated local browser; raw exports retained unchanged under exports/after/c3-20261207-1645.
+- Normalize: 480 states, 2 events, 9 unknown rows, 200 landmarks, 4 faces; 0 normalization issues.
+- Check: 0 blockers, 1 error (EYE_AGGREGATE_MISMATCH frames 174-192), 4 review flags. Not release-ready; reviewer decisions pending.
+
+
+## 2026-12-07 - c3 recheck after user correction
+- Fresh annotations-only exports retained in exports/after/c3-20261207-recheck (previous exports unchanged).
+- Normalize: 480 states, 2 events, 9 unknown rows, 200 landmarks, 4 faces; 0 issues.
+- Check: 0 blockers, 0 errors, 3 review flags. EYE_AGGREGATE_MISMATCH and eyes_closed EVENT_UNKNOWN no longer emitted.
+- Remaining review: phone_event unknown frames 174-192; partial eyes_closed 472-479; landmark mattrai visibility frame 178. Human decisions remain pending; no visual review claimed.
+
+
+## 2026-12-07 - latest c3 review (c3-review-1796662525948)
+- Fresh saved-server exports; normalize 480 states, 2 events, 9 unknown rows, 200 landmarks, 4 faces, 0 issues.
+- Check: 0 blockers, 0 errors, 2 review flags (EVENT_DURATION 472-479; VISIBILITY_MIN mattrai image 178). Previous phone_event EVENT_UNKNOWN cleared.
+- Structural checks only; no claim of visual landmark correctness or reviewer sign-off.
+
+
+## 2026-12-07 - c3 handoff retained
+- Cleaned delivery ZIP metadata only, raw exports unchanged. Re-normalized/check: 0 blockers, 0 errors, 2 pending review flags.
+- Compare cleaned vs retained export: state frame error rate 0; 200 landmarks, 0 errors, NME 0; event F1 1.0.
+- py -3.12 -X utf8 -m pytest -q: 78 passed, 7 skipped.
+- Offline rehearsal PASS (fixtures only). No live demo rehearsal or CVAT annotation changes.
+- Review log records user decision to retain c3 labels, not resolution; c1 sign-off, QC form and independent overlap adjudication remain pending.

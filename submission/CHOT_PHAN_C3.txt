@@ -1,0 +1,14 @@
+CHỐT PHẦN ĐÃ CÓ — 08/12/2026
+Phạm vi: review c3 của Bắc, không phải Release toàn nhóm.
+ĐÃ CHỐT:
+- Bắc xác nhận xem hết 480 frame và 4 ảnh c3.
+- Giữ nhãn hiện tại, không sửa CVAT thêm.
+- Mắt trái ảnh 178: giữ occluded/hand, Bắc xác nhận vẫn ước lượng được vị trí; flag đã được reviewer chấp nhận.
+- Nhắm mắt 472–479: giữ pending do clip kết thúc sau 8 frame, không kết luận dương tính; đã chốt quyết định review.
+- Hai ZIP after annotations-only đã làm sạch metadata; check 0 blocker/0 error, 2 review có quyết định.
+- Nhật ký đã cập nhật, giữ issue_id. Phiếu QC chỉ điền các tiêu chí cấu trúc đủ bằng chứng (A1/B1/B7 c3); không suy pass cho kiểm tra bằng mắt.
+CÒN CHỜ, KHÔNG CHẶN BÀN GIAO PHẦN C3:
+- Xác nhận c1 với Minh.
+- Agreement và hai lượt nhãn Minh–Lực từ An để phân xử.
+- QC các tiêu chí còn trống và số lỗi xác nhận theo tầng; chưa kết luận Release.
+Bộ này sẵn sàng để Bắc chuyển An; agent chưa gửi cho bất kỳ ai.
