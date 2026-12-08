@@ -1,55 +1,55 @@
 layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
-A,A1,g03-c1,,,,,,,1cd8a9d3deb2
-A,A2,g03-c1,,,,,,,1cd8a9d3deb2
-A,A3,g03-c1,,,,,,,1cd8a9d3deb2
-A,A4,g03-c1,,,,,,,1cd8a9d3deb2
-A,A5,g03-c1,,,,,,,1cd8a9d3deb2
-A,A6,g03-c1,,,,,,,1cd8a9d3deb2
-A,A7,g03-c1,,,,,,,1cd8a9d3deb2
-A,A8,g03-c1,,,,,,,1cd8a9d3deb2
-B,B1,g03-c1,,,,,,,1cd8a9d3deb2
-B,B2,g03-c1,,,,,,,1cd8a9d3deb2
-B,B3,g03-c1,,,,,,,1cd8a9d3deb2
-B,B4,g03-c1,,,,,,,1cd8a9d3deb2
-B,B5,g03-c1,,,,,,,1cd8a9d3deb2
-B,B6,g03-c1,,,,,,,1cd8a9d3deb2
-B,B7,g03-c1,,,,,,,1cd8a9d3deb2
-A,A6,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A1,g03-c2,,,,,,,1cd8a9d3deb2
-A,A2,g03-c2,,,,,,,1cd8a9d3deb2
-A,A3,g03-c2,,,,,,,1cd8a9d3deb2
-A,A4,g03-c2,,,,,,,1cd8a9d3deb2
-A,A5,g03-c2,,,,,,,1cd8a9d3deb2
-A,A6,g03-c2,,,,,,,1cd8a9d3deb2
-A,A7,g03-c2,,,,,,,1cd8a9d3deb2
-A,A8,g03-c2,,,,,,,1cd8a9d3deb2
-B,B1,g03-c2,,,,,,,1cd8a9d3deb2
-B,B2,g03-c2,,,,,,,1cd8a9d3deb2
-B,B3,g03-c2,,,,,,,1cd8a9d3deb2
-B,B4,g03-c2,,,,,,,1cd8a9d3deb2
-B,B5,g03-c2,,,,,,,1cd8a9d3deb2
-B,B6,g03-c2,,,,,,,1cd8a9d3deb2
-B,B7,g03-c2,,,,,,,1cd8a9d3deb2
-A,A6,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A1,g03-c3,,pass,,"Latest c3 normalized export: 480 state frames; enum/structure check 0 blocker, 0 error. Not a visual correctness sign-off.",Codex (automated structural check),2026-12-08,"d957f0d653a3,dd0384962d84"
-A,A2,g03-c3,,,,,,,1cd8a9d3deb2
-A,A3,g03-c3,,,,,,,1cd8a9d3deb2
-A,A4,g03-c3,,,,,,,1cd8a9d3deb2
-A,A5,g03-c3,,,,,,,1cd8a9d3deb2
-A,A6,g03-c3,,,,,,,1cd8a9d3deb2
-A,A7,g03-c3,,,,,,,1cd8a9d3deb2
-A,A8,g03-c3,,,,,,,1cd8a9d3deb2
-B,B1,g03-c3,,pass,,Normalized event ranges inside c3 clip 0..479; check emits no EVENT_RANGE.,Codex (automated structural check),2026-12-08,"d957f0d653a3,dd0384962d84"
-B,B2,g03-c3,,,,,,,1cd8a9d3deb2
-B,B3,g03-c3,,,,,,,1cd8a9d3deb2
-B,B4,g03-c3,,,,,,,1cd8a9d3deb2
-B,B5,g03-c3,,,,,,,1cd8a9d3deb2
-B,B6,g03-c3,,,,,,,1cd8a9d3deb2
-B,B7,g03-c3,,pass,,"Saved-server annotations-only exports normalized: 480 state frames, 2 events; cleaned export matches retained export (state error rate 0, event F1 1).",Codex (automated structural check),2026-12-08,"d957f0d653a3,dd0384962d84"
-A,A6,g03-c3r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c3r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c3r,,,,,,,1cd8a9d3deb2
+A,A1,g03-c1,after: g03-c1,pass,,"Đủ 480 frame duy nhất, 0–479; các giá trị state thuộc taxonomy v1.1.",Lực,2026-12-08,e080cf5180f7
+A,A2,g03-c1,g03-c1 after,pass,,"eye_left/eye_right/eye khớp lượt overlap; 188–193 ghi eye=unknown, asymmetric. Nhóm xác nhận Lực tự gán độc lập lượt c1-r2. | Nguồn [1] (report.md), g03-c1/A2; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+A,A3,g03-c1,g03-c1 after,n/a,,"c1 không có cảnh kính hoặc khẩu trang che khuất | Nguồn [1] (report.md), g03-c1/A3; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+A,A4,g03-c1,g03-c1 after,pass,,"clips.csv: modality=synthetic_rgb | Nguồn [1] (report.md), g03-c1/A4; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+A,A5,g03-c1,g03-c1 after,pass,,"không có UNKNOWN_NO_REASON; trường unknown/occluded đều có review_reason | Nguồn [1] (report.md), g03-c1/A5; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+A,A6,g03-c1,g03-c1 after,pass,,"reports/after không có BAD_GROUP, MISSING_POINT_ID, SCHEMA_ENUM | Nguồn [1] (report.md), g03-c1/A6; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,9f18ac504344
+A,A7,g03-c1,g03-c1 after,pass,,"Hai bộ nhãn c1 khớp dung sai 150/150 điểm, NME 0,006788. Nhóm xác nhận Lực tự gán độc lập lượt c1-r2. | Nguồn [1] (report.md), g03-c1/A7; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,9f18ac504344
+A,A8,g03-c1,g03-c1 after,pass,,"không có MISSING_DRIVER, NO_PERMISSION; driver_id=drv-g03; permission_ref trong clips.csv | Nguồn [1] (report.md), g03-c1/A8; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,"e080cf5180f7,9f18ac504344"
+B,B1,g03-c1,after: g03-c1,pass,,2 khoảng sự kiện đều nằm trong 0–479.,Lực,2026-12-08,e080cf5180f7
+B,B2,g03-c1,after: g03-c1,pass,,"2 sự kiện đã đối chiếu ngưỡng 16/30 frame, trạng thái và biên clip trong events.csv.",Lực,2026-12-08,e080cf5180f7
+B,B3,g03-c1,g03-c1 after,pass,,"eyes_closed 18–33 ở cả hai lượt, false tại 34. Nhóm xác nhận Lực tự gán độc lập lượt c1-r2. | Nguồn [1] (report.md), g03-c1/B3; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+B,B4,g03-c1,g03-c1 after,pass,,"So sánh hai lượt: TP=1, FP=0, FN=0. BacDaiCa đã ghi yawn_event=false ở 126–154 ngay từ before. Nhóm xác nhận Lực tự gán độc lập lượt c1-r2. | Nguồn [1] (report.md), g03-c1/B4; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+B,B5,g03-c1,g03-c1 after,pass,,"Hai bộ nhãn khớp các event và trường state đã so. Nhóm xác nhận Lực tự gán độc lập lượt c1-r2. | Nguồn [1] (report.md), g03-c1/B5; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+B,B6,g03-c1,g03-c1 after,pass,,"Minh và Bắc xác nhận giữ pending ở 466–479 (14 frame), xem review_log.csv. | Nguồn [1] (report.md), g03-c1/B6; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+B,B7,g03-c1,g03-c1 after,pass,,"reports/after không có EVENT_STATE_CONFLICT | Nguồn [1] (report.md), g03-c1/B7; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,e080cf5180f7
+A,A6,g03-c1r,g03-c1r after,pass,,"reports/after không có cờ cấu trúc ở ảnh LaPa (group, 7 cụm, 50 ID) | Nguồn [1] (report.md), g03-c1r/A6; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,9f18ac504344
+A,A7,g03-c1r,g03-c1r after,n/a,,"ảnh thật LaPa chưa có bản gán độc lập hay gold phía học viên; không có cờ sai tọa độ hoặc vượt khung | Nguồn [1] (report.md), g03-c1r/A7; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,9f18ac504344
+A,A8,g03-c1r,g03-c1r after,pass,,"permission_ref=lapa-licence-teaching; face_uid=g03-c1r-drv; chỉ gán mặt được chỉ định | Nguồn [1] (report.md), g03-c1r/A8; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,9f18ac504344
+A,A1,g03-c2,after: g03-c2,pass,,"Đủ 480 frame duy nhất, 0–479; các giá trị state thuộc taxonomy v1.1.",Lực,2026-12-08,0890df7c696f
+A,A2,g03-c2,g03-c2 after,pass,,"kiểm tra trên CVAT (state c2): chớp mắt 350-358 (half/closed/half), các frame còn lại open; 0 EYE_AGGREGATE_MISMATCH | Nguồn [1] (report.md), g03-c2/A2; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+A,A3,g03-c2,g03-c2 after,n/a,,"c2 không có kính hoặc khẩu trang; đoạn mặt ngoài khung 53-63 đặt track outside | Nguồn [1] (report.md), g03-c2/A3; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+A,A4,g03-c2,g03-c2 after,pass,,"clips.csv: modality=simulated_gray, không gọi là NIR | Nguồn [1] (report.md), g03-c2/A4; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+A,A5,g03-c2,g03-c2 after,pass,,"không có UNKNOWN_NO_REASON; trường unknown/occluded đều có review_reason | Nguồn [1] (report.md), g03-c2/A5; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+A,A6,g03-c2,g03-c2 after,pass,,"reports/after không có BAD_GROUP, MISSING_POINT_ID, SCHEMA_ENUM | Nguồn [1] (report.md), g03-c2/A6; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,ab4429bb8dca
+A,A7,g03-c2,g03-c2 after,pass,,"kiểm tra trực quan 3 ảnh tổng hợp trên CVAT (landmark c2) (f00120, f00216, f00261); 0 cờ lỗi tọa độ | Nguồn [1] (report.md), g03-c2/A7; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,ab4429bb8dca
+A,A8,g03-c2,g03-c2 after,pass,,"không có MISSING_DRIVER, NO_PERMISSION; driver_id=drv-g03; permission_ref trong clips.csv | Nguồn [1] (report.md), g03-c2/A8; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,"0890df7c696f,ab4429bb8dca"
+B,B1,g03-c2,after: g03-c2,pass,,1 khoảng sự kiện đều nằm trong 0–479.,Lực,2026-12-08,0890df7c696f
+B,B2,g03-c2,after: g03-c2,pass,,"1 sự kiện đã đối chiếu ngưỡng 16/30 frame, trạng thái và biên clip trong events.csv.",Lực,2026-12-08,0890df7c696f
+B,B3,g03-c2,g03-c2 after,pass,,"kiểm tra trên CVAT (state c2) và states.csv: phone_event=true tại 99-128, đặt false tại frame 129 | Nguồn [1] (report.md), g03-c2/B3; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+B,B4,g03-c2,g03-c2 after,pass,,"events.csv có 1 event phone 99-128; các đoạn cầm điện thoại nhìn đường 10-29, nhìn đùi 206-230, chớp mắt 352-356 đều giữ false | Nguồn [1] (report.md), g03-c2/B4; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+B,B5,g03-c2,g03-c2 after,n/a,,"chỉ c1 có bản gán độc lập | Nguồn [1] (report.md), g03-c2/B5; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+B,B6,g03-c2,g03-c2 after,pass,,"unknown.csv ghi track 53..63 outside; không có cờ EVENT_UNKNOWN/partial | Nguồn [1] (report.md), g03-c2/B6; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+B,B7,g03-c2,g03-c2 after,pass,,"reports/after không có EVENT_STATE_CONFLICT | Nguồn [1] (report.md), g03-c2/B7; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,0890df7c696f
+A,A6,g03-c2r,g03-c2r after,pass,,"reports/after không có cờ cấu trúc ở ảnh LaPa (group, 7 cụm, 50 ID) | Nguồn [1] (report.md), g03-c2r/A6; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,ab4429bb8dca
+A,A7,g03-c2r,g03-c2r after,pass,,"đã rà soát thủ công trên CVAT (landmark c2) frame 3 quanh tâm (370, 442) sau pre-label MediaPipe cục bộ; chưa có gold phía học viên | Nguồn [1] (report.md), g03-c2r/A7; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,ab4429bb8dca
+A,A8,g03-c2r,g03-c2r after,pass,,"permission_ref=lapa-licence-teaching; face_uid=g03-c2r-drv; chỉ gán mặt được chỉ định | Nguồn [1] (report.md), g03-c2r/A8; cùng nguồn theo manifest, nhãn after tương ứng khớp BacDaiCa.",Lực,2026-12-08,ab4429bb8dca
+A,A1,g03-c3,,pass,,"Latest c3 normalized export: 480 state frames; enum/structure check 0 blocker, 0 error. Not a visual correctness sign-off.",Lực,2026-12-08,fe7b95759581
+A,A2,g03-c3,g03-c3 after,pass,,"BacDaiCa: 125–139: eye=closed liên tục 15 frame, eyes_closed_event=false. 472–479: eye=closed đủ 8 frame. Đối chiếu nhãn và kết quả check; phần rà video c3 của Bắc ghi tại CHOT_PHAN_C3.txt. | Nguồn [1] (report.md), c3/A2 (pass).",Lực,2026-12-08,fe7b95759581
+A,A3,g03-c3,g03-c3 after,pass,,"BacDaiCa: 174–192 và 228–254: eye=occluded, eyes_closed_event=unknown. 296–329 và 360–394: mouth=occluded, yawn_event=unknown. Các đoạn đều có review_reason=occlusion. | Nguồn [1] (report.md), c3/A3 (pass).",Lực,2026-12-08,fe7b95759581
+A,A4,g03-c3,g03-c3 after,pass,,"clips.csv: modality=synthetic_rgb | Nguồn [1] (report.md), g03-c3/A4; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,fe7b95759581
+A,A5,g03-c3,g03-c3 after,pass,,"không có UNKNOWN_NO_REASON; trường unknown/occluded đều có review_reason | Nguồn [1] (report.md), g03-c3/A5; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,fe7b95759581
+A,A6,g03-c3,g03-c3 after,pass,,"Check after: đủ 50 ID/mặt; không có BAD_GROUP, MISSING_POINT_ID. Cờ visibility c3 f00178 có quyết định riêng trong review_log. | Nguồn [1] (report.md), g03-c3/A6; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,0ac0e6e4bac4
+A,A7,g03-c3,g03-c3 after,n/a,,"BacDaiCa: Chưa có gold hoặc lượt độc lập kiểm vị trí điểm c3. P12–13 ảnh f00319 khác visibility giữa hai repo; phiếu không dùng mức trùng giữa hai nhóm để kết luận độ đúng tọa độ. | Nguồn [1] (report.md), c3/A7 (n/a).",Lực,2026-12-08,0ac0e6e4bac4
+A,A8,g03-c3,g03-c3 after,pass,,"Manifest có permission_ref. Box mang role=driver; trên ảnh LaPa c3r, tâm chỉ định (296,393) nằm trong box của nhóm. | Nguồn [1] (report.md), g03-c3/A8; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,"fe7b95759581,0ac0e6e4bac4"
+B,B1,g03-c3,,pass,,Normalized event ranges inside c3 clip 0..479; check emits no EVENT_RANGE.,Lực,2026-12-08,fe7b95759581
+B,B2,g03-c3,after: g03-c3,pass,,"2 sự kiện đã đối chiếu ngưỡng 16/30 frame, trạng thái và biên clip trong events.csv.",Lực,2026-12-08,fe7b95759581
+B,B3,g03-c3,g03-c3 after,pass,,"events.csv: yawn 55–84; eyes_closed 472–479 pending. Hai khoảng khớp giữa hai repo. | Nguồn [1] (report.md), g03-c3/B3; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,fe7b95759581
+B,B4,g03-c3,g03-c3 after,pass,,"BacDaiCa: Trong phạm vi đối chiếu hai export after, các sự kiện khớp tên và biên: yawn 55–84 confirmed, eyes_closed 472–479 pending. 36 frame phone_event là unknown ở BacDaiCa và false ở nguồn [1]; không sinh thêm sự kiện dương tính. | Nguồn [1] (report.md), c3/B4 (pass).",Lực,2026-12-08,fe7b95759581
+B,B5,g03-c3,g03-c3 after,n/a,,"chỉ c1 có bản gán độc lập | Nguồn [1] (report.md), g03-c3/B5; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,fe7b95759581
+B,B6,g03-c3,g03-c3 after,pass,,"BacDaiCa: bản export sau hiệu chỉnh B6 có 8/8 frame 472–479 eyes_closed_event=true, review_reason=partial_event, can_review=true. events.csv ghi partial_end=1, pending. Bắc đã xác nhận giữ pending. Nguồn [1] (report.md), c3/B6.",Lực,2026-12-08,fe7b95759581
+B,B7,g03-c3,,pass,,"Saved-server annotations-only exports normalized: 480 state frames, 2 events; cleaned export matches retained export (state error rate 0, event F1 1).",Lực,2026-12-08,fe7b95759581
+A,A6,g03-c3r,g03-c3r after,pass,,"Check after: đủ 50 ID/mặt; không có BAD_GROUP, MISSING_POINT_ID. Cờ visibility c3 f00178 có quyết định riêng trong review_log. | Nguồn [1] (report.md), g03-c3r/A6; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,0ac0e6e4bac4
+A,A7,g03-c3r,g03-c3r after,n/a,,"ảnh thật LaPa chưa có bản gán độc lập hay gold phía học viên; không có cờ sai tọa độ hoặc vượt khung | Nguồn [1] (report.md), g03-c3r/A7; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,0ac0e6e4bac4
+A,A8,g03-c3r,g03-c3r after,pass,,"Manifest có permission_ref. Box mang role=driver; trên ảnh LaPa c3r, tâm chỉ định (296,393) nằm trong box của nhóm. | Nguồn [1] (report.md), g03-c3r/A8; đối chiếu riêng với BacDaiCa.",Lực,2026-12-08,0ac0e6e4bac4

@@ -1,0 +1,17 @@
+# Mẫu: state c1; landmark 3 ảnh tổng hợp c1; 2 event c1 và ca biên cuối c3.
+# 150 điểm đã so, 51 điểm vượt dung sai; chưa phân xử để tính tỷ lệ lỗi lượt before.
+permission_ok: true
+reference_ok: false
+guideline_ok: true
+coverage_ok: true
+review_complete: false
+layers:
+- name: A_state_frames
+  sample_n: 480
+  confirmed_errors: 0
+- name: A_landmark_points
+  sample_n: 0
+  confirmed_errors: 0
+- name: B_events
+  sample_n: 3
+  confirmed_errors: 0

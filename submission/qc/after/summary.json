@@ -29,52 +29,55 @@
       "VISIBILITY_MIN"
     ],
     "guideline_version": "dms-lab-v1.1",
-    "annotation_version": "0ac0e6e4bac4,8b768aec8163",
+    "annotation_version": "0890df7c696f,0ac0e6e4bac4,9f18ac504344,ab4429bb8dca,e080cf5180f7,fe7b95759581",
     "by_modality": {
-      "synthetic_rgb": 2
+      "synthetic_rgb": 3
     },
     "by_scenario": {
+      "fatigue": 1,
       "occlusion": 2
     },
     "by_annotator": "n/a (set annotator_id in assignments.csv)"
   },
   "units_checked": {
-    "clips": 1,
-    "state_frames": 480,
-    "state_frames_visible": 480,
-    "state_frames_unknown_any": 44,
-    "events": 2,
-    "events_confirmed": 1,
-    "events_pending": 1,
-    "landmark_images": 4,
-    "landmark_faces": 4,
-    "landmark_points": 200
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1429,
+    "state_frames_unknown_any": 50,
+    "events": 5,
+    "events_confirmed": 3,
+    "events_pending": 2,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
   },
-  "flags_total": 2,
+  "flags_total": 3,
   "by_severity": {
     "blocker": 0,
     "error": 0,
-    "review": 2
+    "review": 3
   },
   "by_rule": {
-    "EVENT_DURATION": 1,
+    "EVENT_DURATION": 2,
     "VISIBILITY_MIN": 1
   },
   "by_rule_severity": {
     "EVENT_DURATION": {
-      "review": 1
+      "review": 2
     },
     "VISIBILITY_MIN": {
       "review": 1
     }
   },
   "by_clip": {
+    "g03-c1": 1,
     "g03-c3": 2
   },
   "by_modality": {
-    "synthetic_rgb": 2
+    "synthetic_rgb": 3
   },
   "by_scenario": {
+    "fatigue": 1,
     "occlusion": 2
   },
   "confirmed_errors": 0,
